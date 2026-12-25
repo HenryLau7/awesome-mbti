@@ -36,6 +36,7 @@
 | **FDTI (复旦大学人格测试)** | 复旦大学主题的人格测试。 | [@LinearSakana](https://github.com/LinearSakana) | [Demo](https://fdti.ma-tcha.tech/) / [Repo](https://github.com/LinearSakana/fdti-pages) |
 | **GBTI (股市)** | 20 道题，测试你的交易人格。 | 同花顺公司 | [Demo](https://marketing.ths123.com/gbti) |
 | **HERTI (她的人格地图)** | 历史隐藏了她们, 但你的灵魂里,有一块碎片, 正以她的频率震动。 | Rheaa/VanessaAsher@小红书 | [Demo](https://herti.us) |
+| **IdolTypes (K-pop 舞台人格测试)** | 面向 K-pop 粉丝的 5 维舞台定位衍生测试（16 种舞台原型），支持 300 DPI 可打印小卡导出与双人兼容雷达对比，纯前端运行、免登录。 | [@yingjieapple2026-tech](https://github.com/yingjieapple2026-tech) | [Demo](https://idoltypes.com/) |
 | **IVLTI (第五人格测试)** | 测测你最像IVL里的谁。 | 月亮成瘾症@小红书 | [Demo](https://ivlti.asia/) |
 | **JCCMBTI (金铲铲人格测试)** | 16道题目，测出你的金铲铲人格，内含4种稀有人格！你能触发「含家铲」「狗运铲」吗？ | 悲伤的起早了@小红书 | [Demo](https://jccmbti.netlify.app/) |
 | **LXSTI (留学生人格测试)** | 留学生生存图鉴主题的 16 人格测试，以留学生活场景为切入点，匹配不同的留学生存人格类型。 | MemoryPillow@小红书 | [Demo](https://lxsti.dev/) |
